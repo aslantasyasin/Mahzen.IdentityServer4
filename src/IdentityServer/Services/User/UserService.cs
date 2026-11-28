@@ -1,4 +1,5 @@
-﻿using IdentityServer.Services.Login;
+﻿using IdentityServer.Services.Legal;
+using IdentityServer.Services.Login;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -68,9 +69,7 @@ namespace IdentityServer.Services.User
         }
 
         public const string ConsentRequiredMessage = "Üyelik Sözleşmesi ve Gizlilik Politikası onayı zorunludur.";
-
-        // SHA-256 hex özeti uzunluğu. Onay kaydındaki ContentHash bu biçimde olmalı.
-        private const int ContentHashLength = 64;
+        public const string ConsentOutdatedCode = "ConsentOutdated";
 
         // Kabul edilebilir onay dizisi üst sınırı. Zorunlu doküman sayısı bugün 2;
         // sınır, ileride doküman eklenirse kodu değiştirmeye gerek kalmasın diye
@@ -88,8 +87,9 @@ namespace IdentityServer.Services.User
         // ekletmesine izin verirdi (md. 5 — girdi kümesi sınırsız büyüyemez). Bu kurguda
         // girdi kaç eleman içerirse içersin en fazla RequiredRegistrationConsents.Length
         // satır yazılır ve tekrar eden türler kendiliğinden elenir.
-        private static List<ConsentAcceptanceDto> ResolveRegistrationConsents(List<ConsentAcceptanceDto> documents)
+        public static List<ConsentAcceptanceDto> ResolveRegistrationConsents(List<ConsentAcceptanceDto> documents, out string error)
         {
+            error = ConsentRequiredMessage;
             if (documents == null || documents.Count == 0 || documents.Count > MaxAcceptedDocuments)
                 return null;
 
@@ -108,29 +108,21 @@ namespace IdentityServer.Services.User
                 if (match == null)
                     return null;
 
-                // Sürüm ve içerik özeti olmayan onay kaydı ispat değeri taşımaz;
-                // eksik/bozuk veriyle yazmaktansa kaydı reddetmek doğru.
-                if (string.IsNullOrWhiteSpace(match.Version) || !IsSha256Hex(match.ContentHash))
+                var current = LegalDocumentCatalog.Find(requiredName);
+                if (string.IsNullOrEmpty(match.ContentHash))
                     return null;
 
-                resolved.Add(match);
+                if (!string.Equals(match.Version, current.Version, StringComparison.Ordinal)
+                    || !string.Equals(match.ContentHash, current.ContentHash, StringComparison.OrdinalIgnoreCase))
+                {
+                    error = ConsentOutdatedCode;
+                    return null;
+                }
+
+                resolved.Add(new ConsentAcceptanceDto { DocumentType = requiredName, Version = current.Version, ContentHash = current.ContentHash });
             }
 
             return resolved;
-        }
-
-        private static bool IsSha256Hex(string value)
-        {
-            if (string.IsNullOrEmpty(value) || value.Length != ContentHashLength)
-                return false;
-
-            foreach (var c in value)
-            {
-                var isHex = (c >= '0' && c <= '9') || (c >= 'a' && c <= 'f') || (c >= 'A' && c <= 'F');
-                if (!isHex) return false;
-            }
-
-            return true;
         }
 
         public async Task<ApiResponse<string>> CreateUserAsync(ApplicationUserRequestDto userRequestDto)
@@ -138,9 +130,9 @@ namespace IdentityServer.Services.User
             var response = new ApiResponse<string>();
             try
             {
-                var consentsToRecord = ResolveRegistrationConsents(userRequestDto.AcceptedDocuments);
+                var consentsToRecord = ResolveRegistrationConsents(userRequestDto.AcceptedDocuments, out var consentError);
                 if (consentsToRecord == null)
-                    return ApiResponse<string>.Fail(ConsentRequiredMessage);
+                    return ApiResponse<string>.Fail(consentError);
 
                 var getUserByEmail = await _userManager.FindByEmailAsync(userRequestDto.Email);
                 if (getUserByEmail != null)

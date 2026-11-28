@@ -1,0 +1,128 @@
+{
+  "documentType": "PrivacyPolicy",
+  "title": "Gizlilik Politikası ve KVKK Aydınlatma Metni",
+  "version": "2026-08-29",
+  "lastUpdated": "29 Ağustos 2026",
+  "sections": [
+    {
+      "title": "1. Veri Sorumlusu",
+      "paragraphs": [
+        "6698 sayılı Kişisel Verilerin Korunması Kanunu (\"KVKK\") uyarınca kişisel verileriniz, veri sorumlusu sıfatıyla [Şirket Ticari Unvanı] (\"Bezzazistan\") tarafından aşağıda açıklanan kapsamda işlenmektedir.",
+        "Veri sorumlusu iletişim bilgileri: [Şirket Adresi] — MERSİS: [MERSİS No] — E-posta: [destek@ornek.com]"
+      ],
+      "items": []
+    },
+    {
+      "title": "2. İşlenen Kişisel Veriler",
+      "paragraphs": [],
+      "items": [
+        "Kimlik verisi: ad, soyad; kurumsal üyelerde vergi dairesi ve vergi numarası.",
+        "İletişim verisi: e-posta adresi, telefon numarası, teslimat ve fatura adresi.",
+        "Müşteri işlem verisi: sipariş geçmişi, sepet ve favori kayıtları, iade ve talep kayıtları, ürün yorumları.",
+        "İşlem güvenliği verisi: IP adresi, oturum ve giriş kayıtları, çerez kayıtları, cihaz ve tarayıcı bilgisi.",
+        "Finans verisi: fatura bilgileri, ödeme işleminin sonucu ve tutarı. Kart numarası ve güvenlik kodu Site sistemlerinde saklanmaz.",
+        "Pazarlama verisi: açık rızaya dayalı olarak alışveriş tercihleri ve ileti izin kayıtları.",
+        "Hukuki işlem verisi: talep, şikâyet ve uyuşmazlık kayıtları."
+      ]
+    },
+    {
+      "title": "3. Kişisel Verilerin Toplanma Yöntemi",
+      "paragraphs": [
+        "Kişisel verileriniz; üyelik ve sipariş formları, hesap ayarları, müşteri hizmetleri kanalları, çerezler ve benzeri teknolojiler ile ödeme ve kargo süreçlerinde iş ortaklarımızdan elde edilen kayıtlar aracılığıyla, tamamen veya kısmen otomatik yollarla toplanmaktadır."
+      ],
+      "items": []
+    },
+    {
+      "title": "4. Kişisel Verilerin İşlenme Amaçları",
+      "paragraphs": [],
+      "items": [
+        "Üyelik kaydının oluşturulması, e-posta doğrulaması ve hesap güvenliğinin sağlanması.",
+        "Sipariş sürecinin yürütülmesi: ödeme, faturalandırma, teslimat, iade ve değişim işlemleri.",
+        "Müşteri destek taleplerinin, şikâyet ve itirazların karşılanması.",
+        "Dolandırıcılık ve kötüye kullanımın önlenmesi, bilgi güvenliği süreçlerinin yürütülmesi.",
+        "Mevzuattan doğan saklama, bildirim ve bilgi verme yükümlülüklerinin yerine getirilmesi.",
+        "Hizmet kalitesinin ölçülmesi ve iyileştirilmesi amacıyla anonim/istatistiksel analizler yapılması.",
+        "Açık rızanız bulunması hâlinde kampanya, indirim ve tanıtım içerikli ticari elektronik ileti gönderilmesi."
+      ]
+    },
+    {
+      "title": "5. İşlemenin Hukuki Sebepleri",
+      "paragraphs": [],
+      "items": [
+        "KVKK m. 5/2-c: Bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (üyelik ve satış sözleşmesi).",
+        "KVKK m. 5/2-ç: Veri sorumlusunun hukuki yükümlülüğünü yerine getirmesi (vergi, ticaret ve tüketici mevzuatı).",
+        "KVKK m. 5/2-e: Bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması.",
+        "KVKK m. 5/2-f: İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaat (güvenlik ve hizmet iyileştirme).",
+        "KVKK m. 5/1: Açık rıza (yalnızca pazarlama iletileri ve zorunlu olmayan çerezler bakımından)."
+      ]
+    },
+    {
+      "title": "6. Kişisel Verilerin Aktarılması",
+      "paragraphs": [
+        "Kişisel verileriniz, yalnızca yukarıdaki amaçların gerektirdiği ölçüde ve KVKK m. 8 ve 9'daki şartlara uygun olarak aşağıdaki taraflara aktarılabilir:"
+      ],
+      "items": [
+        "Kargo ve lojistik firmaları: teslimatın gerçekleştirilmesi amacıyla ad, telefon ve teslimat adresi.",
+        "Lisanslı ödeme kuruluşları ve bankalar: ödeme işleminin tamamlanması amacıyla.",
+        "Bilgi teknolojileri ve altyapı hizmet sağlayıcıları: barındırma, e-posta ve SMS gönderimi, hata izleme.",
+        "Site üzerinden satış yapan üçüncü taraf satıcılar: yalnızca ilgili siparişin ifası için gerekli bilgilerle sınırlı olarak.",
+        "Yetkili kamu kurum ve kuruluşları ile yargı mercileri: mevzuattan doğan talep ve yükümlülükler kapsamında."
+      ]
+    },
+    {
+      "title": "7. Saklama Süreleri",
+      "paragraphs": [],
+      "items": [
+        "Üyelik verileri, üyelik devam ettiği sürece; üyeliğin sona ermesinden sonra zamanaşımı süreleri boyunca saklanır.",
+        "Sipariş, fatura ve ödemeye ilişkin kayıtlar, vergi ve ticaret mevzuatı uyarınca 10 yıl süreyle saklanır.",
+        "İşlem güvenliği ve trafik kayıtları, ilgili mevzuatta öngörülen süreler boyunca saklanır.",
+        "Saklama süresi dolan veriler silinir, yok edilir veya anonim hâle getirilir."
+      ]
+    },
+    {
+      "title": "8. Çerezler",
+      "paragraphs": [
+        "Site'de oturumun sürdürülmesi, sepet içeriğinin korunması ve güvenlik amacıyla zorunlu çerezler kullanılır. Bu çerezler olmadan Site'nin temel işlevleri çalışmaz.",
+        "Performans ölçümü ve pazarlama amaçlı çerezler yalnızca açık rızanız ile kullanılır. Çerez tercihlerinizi dilediğiniz zaman tarayıcı ayarlarınızdan veya Site'deki çerez bildirimi üzerinden değiştirebilirsiniz."
+      ],
+      "items": []
+    },
+    {
+      "title": "9. Veri Güvenliği",
+      "paragraphs": [
+        "Kişisel verilerinizin hukuka aykırı işlenmesini ve verilere hukuka aykırı erişilmesini önlemek amacıyla; aktarımda şifreleme (HTTPS), şifrelerin geri döndürülemez biçimde saklanması, yetki ve erişim kontrolü, kayıt tutma ve düzenli güvenlik testleri dâhil olmak üzere gerekli teknik ve idari tedbirler alınmaktadır.",
+        "Buna rağmen hesap şifrenizin gizli tutulması sizin sorumluluğunuzdadır. Şifrenizi üçüncü kişilerle paylaşmayınız."
+      ],
+      "items": []
+    },
+    {
+      "title": "10. İlgili Kişi Olarak Haklarınız (KVKK m. 11)",
+      "paragraphs": [],
+      "items": [
+        "Kişisel verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse buna ilişkin bilgi talep etme.",
+        "İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme.",
+        "Yurt içinde veya yurt dışında verilerin aktarıldığı üçüncü kişileri bilme.",
+        "Eksik veya yanlış işlenmiş verilerin düzeltilmesini isteme.",
+        "Mevzuatta öngörülen şartlar çerçevesinde verilerin silinmesini veya yok edilmesini isteme.",
+        "Düzeltme, silme ve yok etme işlemlerinin verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme.",
+        "Verilerin münhasıran otomatik sistemler ile analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme.",
+        "Verilerin kanuna aykırı işlenmesi sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme."
+      ]
+    },
+    {
+      "title": "11. Başvuru Yöntemi",
+      "paragraphs": [
+        "Yukarıdaki haklarınıza ilişkin taleplerinizi, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak [destek@ornek.com] adresine veya [Şirket Adresi] adresine yazılı olarak iletebilirsiniz.",
+        "Talebiniz, niteliğine göre en kısa sürede ve her hâlükârda en geç 30 (otuz) gün içinde ücretsiz olarak sonuçlandırılır. İşlemin ayrıca bir maliyet gerektirmesi hâlinde Kişisel Verileri Koruma Kurulu'nca belirlenen tarifedeki ücret alınabilir."
+      ],
+      "items": []
+    },
+    {
+      "title": "12. Politikada Yapılacak Değişiklikler",
+      "paragraphs": [
+        "Bezzazistan, işbu Gizlilik Politikası ve Aydınlatma Metni'ni güncelleme hakkını saklı tutar. Güncel metin Site'de yayımlandığı tarihte yürürlüğe girer; sayfanın başındaki \"Son güncelleme\" tarihi yürürlükteki sürümü gösterir."
+      ],
+      "items": []
+    }
+  ]
+}

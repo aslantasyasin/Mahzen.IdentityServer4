@@ -1,0 +1,153 @@
+{
+  "documentType": "TermsOfUse",
+  "title": "Üyelik Sözleşmesi ve Kullanım Koşulları",
+  "version": "2026-08-29",
+  "lastUpdated": "29 Ağustos 2026",
+  "sections": [
+    {
+      "title": "1. Taraflar ve Sözleşmenin Konusu",
+      "paragraphs": [
+        "İşbu Üyelik Sözleşmesi ve Kullanım Koşulları (\"Sözleşme\"), [Şirket Ticari Unvanı] (\"Bezzazistan\") ile bezzazistan.com adresinde yayınlanan internet sitesine (\"Site\") üye olan gerçek veya tüzel kişi (\"Üye\") arasında elektronik ortamda kurulmuştur.",
+        "Sözleşme'nin konusu; Üye'nin Site üzerinden sunulan hizmetlerden yararlanma şartlarının, tarafların karşılıklı hak ve yükümlülüklerinin belirlenmesidir.",
+        "Üye, kayıt formundaki onay kutusunu işaretleyerek işbu Sözleşme'yi ve Gizlilik Politikası'nı okuduğunu, anladığını ve tüm hükümleriyle kabul ettiğini beyan eder."
+      ],
+      "items": []
+    },
+    {
+      "title": "2. Tanımlar",
+      "paragraphs": [],
+      "items": [
+        "Site: bezzazistan.com alan adı ve alt alan adlarında yayınlanan internet sitesi ile mobil uygulamaları.",
+        "Üye: Site'ye kayıt olan ve sunulan hizmetlerden yararlanan gerçek veya tüzel kişi.",
+        "Satıcı: Site üzerinden ürün sunan Bezzazistan veya Bezzazistan ile sözleşmesi bulunan üçüncü taraf satıcılar.",
+        "Hizmet: Ürünlerin listelenmesi, sipariş oluşturma, ödeme, teslimat takibi, iade ve destek süreçleri dâhil olmak üzere Site üzerinden sunulan tüm hizmetler.",
+        "Tüketici: Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi (6502 sayılı Tüketicinin Korunması Hakkında Kanun anlamında)."
+      ]
+    },
+    {
+      "title": "3. Üyelik ve Hesap Güvenliği",
+      "paragraphs": [],
+      "items": [
+        "Üyelik; kayıt formunun eksiksiz ve doğru doldurulması ve bildirilen e-posta adresinin doğrulanması ile tamamlanır.",
+        "18 yaşından küçük kişiler ve fiil ehliyeti bulunmayanlar üye olamaz.",
+        "Her Üye yalnızca bir hesap açabilir. Üyelik hakkı devredilemez.",
+        "Hesap şifresinin gizli tutulmasından Üye sorumludur; hesabı üzerinden gerçekleştirilen tüm işlemler Üye tarafından yapılmış sayılır.",
+        "Hesabına yetkisiz erişim şüphesi bulunan Üye, durumu gecikmeksizin [destek@ornek.com] adresine bildirmekle yükümlüdür.",
+        "Kayıt sırasında gerçeğe aykırı, eksik veya yanıltıcı bilgi verildiğinin tespiti hâlinde Bezzazistan, üyeliği askıya alma veya sona erdirme hakkını saklı tutar."
+      ]
+    },
+    {
+      "title": "4. Üyenin Hak ve Yükümlülükleri",
+      "paragraphs": [],
+      "items": [
+        "Üye, Site'yi yürürlükteki mevzuata, genel ahlaka ve işbu Sözleşme'ye uygun şekilde kullanacağını kabul eder.",
+        "Üye, üçüncü kişilere ait kimlik, iletişim veya ödeme bilgilerini kullanamaz.",
+        "Site'nin güvenliğini veya işleyişini tehdit eden davranışlarda bulunulamaz; otomatik veri toplama (scraping, bot), tersine mühendislik, yük testi, kaynak kodun kopyalanması ve benzeri eylemler yasaktır.",
+        "Üye tarafından yazılan yorum, soru ve değerlendirmeler; hakaret, reklam, yanıltıcı beyan, kişisel veri veya üçüncü kişilerin haklarını ihlal eden içerik barındıramaz. Bu nitelikteki içerikler bildirimsiz kaldırılabilir.",
+        "Toptan ve kurumsal alım yapan Üye'ler, fatura düzenlenebilmesi için vergi dairesi ve vergi numarası bilgilerini doğru olarak bildirmekle yükümlüdür.",
+        "Üye, bu maddeye aykırılık nedeniyle doğacak her türlü zarardan doğrudan sorumludur."
+      ]
+    },
+    {
+      "title": "5. Bezzazistan'ın Hak ve Yükümlülükleri",
+      "paragraphs": [],
+      "items": [
+        "Hizmetlerin kesintisiz sunulması için makul teknik çaba gösterilir; bakım, güncelleme, teknik arıza veya mevzuattan doğan zorunluluklar nedeniyle hizmet geçici olarak durdurulabilir.",
+        "Ürün fiyatları, kampanya ve indirim koşulları önceden bildirim yapılmaksızın değiştirilebilir. Yapılan değişiklikler, değişiklikten önce kurulmuş siparişleri etkilemez.",
+        "Sistemsel veya dizgi kaynaklı açık fiyat/stok hatası hâlinde ilgili sipariş iptal edilebilir; tahsil edilmiş bedel, kesinti yapılmaksızın Üye'ye iade edilir.",
+        "Üçüncü taraf satıcılar tarafından sunulan ürünlerde satıcı sıfatı ilgili satıcıya aittir; Bezzazistan'ın sorumluluğu aracılık hizmetinin gereği gibi sunulmasıyla sınırlıdır.",
+        "Site'de yer alabilecek üçüncü taraf bağlantılarının içeriğinden Bezzazistan sorumlu değildir."
+      ]
+    },
+    {
+      "title": "6. Sipariş, Sözleşmenin Kurulması ve Ödeme",
+      "paragraphs": [],
+      "items": [
+        "Site'de ürünlerin sergilenmesi bir satış teklifi değil, teklife davettir. Satış sözleşmesi, siparişin onaylanması ile kurulur.",
+        "Kredi kartı veya banka kartı ile yapılan ödemelerde tahsilat anlık gerçekleşir; ödeme onayı alınmadan sipariş oluşturulmaz. Bu nedenle \"ödemesi beklenen\" statüsünde bir sipariş bulunmaz.",
+        "Ödeme işlemleri lisanslı ödeme kuruluşları aracılığıyla yürütülür. Kart bilgileri ödeme kuruluşuna doğrudan iletilir ve Site sistemlerinde saklanmaz.",
+        "Sipariş onaylandıktan sonra stok yetersizliği tespit edilirse sipariş iptal edilir ve tahsil edilen bedel iade edilir.",
+        "Ürün fiyatlarının KDV dâhil olup olmadığı ilgili ürün sayfasında belirtilir. Kargo ve varsa diğer masraflar sipariş özetinde ayrıca gösterilir.",
+        "Fatura, sipariş sırasında bildirilen fatura bilgilerine göre düzenlenir. Bildirilen bilgilerin doğruluğundan Üye sorumludur."
+      ]
+    },
+    {
+      "title": "7. Teslimat",
+      "paragraphs": [],
+      "items": [
+        "Ürünler, sipariş sırasında bildirilen teslimat adresine anlaşmalı kargo firmaları aracılığıyla gönderilir.",
+        "Tahmini teslim süresi ürün sayfasında belirtilir; bu süre kargo firmasından, olumsuz hava koşullarından veya resmî tatillerden kaynaklanan sebeplerle uzayabilir.",
+        "Teslimat adresinin eksik veya hatalı bildirilmesi nedeniyle oluşan gecikme ve ek masraflardan Üye sorumludur.",
+        "Kargo paketinin hasarlı teslim edilmesi hâlinde Üye, ürünü teslim almadan önce kargo görevlisine tutanak düzenletmeli ve durumu müşteri hizmetlerine bildirmelidir."
+      ]
+    },
+    {
+      "title": "8. Cayma Hakkı, İade ve Değişim",
+      "paragraphs": [
+        "Tüketici sıfatını haiz Üye, ürünü teslim aldığı tarihten itibaren 14 (on dört) gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin sözleşmeden cayma hakkına sahiptir."
+      ],
+      "items": [
+        "Cayma hakkının kullanılabilmesi için ürünün kullanılmamış, yeniden satılabilir durumda ve orijinal ambalajıyla birlikte iade edilmesi gerekir.",
+        "Mesafeli Sözleşmeler Yönetmeliği uyarınca; Üye'nin istekleri doğrultusunda hazırlanan veya kişiye özel üretilen ürünler ile metrajla kesilerek satılan kumaşlarda cayma hakkı kullanılamaz.",
+        "Ticari veya mesleki amaçla (toptan/kurumsal) alım yapan Üye tüketici sayılmadığından, bu Üye'ler bakımından cayma hakkına ilişkin hükümler uygulanmaz; iade ve değişim koşulları taraflar arasındaki ticari şartlara tabidir.",
+        "Cayma hakkının usulüne uygun kullanılması hâlinde ürün bedeli ve varsa teslimat masrafı, iadenin ulaşmasını takip eden 14 gün içinde ödemenin yapıldığı araca iade edilir. Bankaya bağlı yansıma süreleri bu sürenin dışındadır.",
+        "Ayıplı ürün teslimi hâlinde 6502 sayılı Kanun'da öngörülen seçimlik haklar saklıdır."
+      ]
+    },
+    {
+      "title": "9. Fikri Mülkiyet Hakları",
+      "paragraphs": [
+        "Site'de yer alan tasarım, yazılım, marka, logo, metin, görsel ve veritabanı içeriğine ilişkin tüm fikrî ve sınai haklar Bezzazistan'a veya ilgili hak sahiplerine aittir.",
+        "Bu içerikler, önceden yazılı izin alınmaksızın kopyalanamaz, çoğaltılamaz, değiştirilemez, yeniden yayınlanamaz veya ticari amaçla kullanılamaz."
+      ],
+      "items": []
+    },
+    {
+      "title": "10. Kişisel Verilerin Korunması",
+      "paragraphs": [
+        "Üye'ye ait kişisel veriler, 6698 sayılı Kişisel Verilerin Korunması Kanunu ve ilgili mevzuata uygun olarak işlenir.",
+        "İşlenen veri kategorileri, işleme amaçları, hukuki sebepler, aktarım ve saklama süreleri ile Üye'nin sahip olduğu haklar Gizlilik Politikası ve KVKK Aydınlatma Metni'nde ayrıntılı olarak açıklanmıştır."
+      ],
+      "items": []
+    },
+    {
+      "title": "11. Sözleşmenin Süresi ve Feshi",
+      "paragraphs": [],
+      "items": [
+        "Sözleşme, üyeliğin tamamlandığı anda yürürlüğe girer ve üyelik sona erene kadar geçerliliğini korur.",
+        "Üye, hesabını kapatarak üyeliğini dilediği zaman sonlandırabilir. Devam eden sipariş, ödeme ve iade süreçleri ile mevzuattan doğan saklama yükümlülükleri bundan etkilenmez.",
+        "Bezzazistan, Sözleşme'ye aykırılık hâlinde üyeliği askıya alabilir veya tek taraflı olarak feshedebilir."
+      ]
+    },
+    {
+      "title": "12. Mücbir Sebep",
+      "paragraphs": [
+        "Doğal afet, salgın, savaş, seferberlik, grev, siber saldırı, elektrik ve iletişim altyapısı kesintileri, resmî makam kararları ve tarafların kontrolü dışındaki benzer hâller mücbir sebep sayılır. Mücbir sebep süresince tarafların yükümlülükleri askıya alınır ve bu süre boyunca ifa edilemeyen edimler nedeniyle taraflar sorumlu tutulamaz."
+      ],
+      "items": []
+    },
+    {
+      "title": "13. Sözleşme Değişiklikleri",
+      "paragraphs": [
+        "Bezzazistan, işbu Sözleşme'de değişiklik yapma hakkını saklı tutar. Güncel metin Site'de yayımlandığı tarihte yürürlüğe girer ve yürürlük tarihinden sonra kurulan işlemlere uygulanır. Sayfanın başındaki \"Son güncelleme\" tarihi, yürürlükteki sürümü gösterir."
+      ],
+      "items": []
+    },
+    {
+      "title": "14. Uyuşmazlıkların Çözümü",
+      "paragraphs": [
+        "Tüketici sıfatını haiz Üye'ler, Ticaret Bakanlığı'nca her yıl belirlenen parasal sınırlar çerçevesinde ikametgâhının veya işlemin yapıldığı yerin Tüketici Hakem Heyetleri'ne ya da Tüketici Mahkemeleri'ne başvurabilir.",
+        "Tüketici sayılmayan Üye'ler ile aramızda doğacak uyuşmazlıklarda İstanbul Merkez (Çağlayan) Mahkemeleri ve İcra Daireleri yetkilidir. Sözleşme'ye Türk hukuku uygulanır."
+      ],
+      "items": []
+    },
+    {
+      "title": "15. Yürürlük ve İletişim",
+      "paragraphs": [
+        "15 maddeden oluşan işbu Sözleşme, Üye'nin kayıt formundaki onay kutusunu işaretlemesi ile elektronik ortamda kurulmuş ve yürürlüğe girmiştir.",
+        "İletişim: [Şirket Ticari Unvanı] — [Şirket Adresi] — MERSİS: [MERSİS No] — E-posta: [destek@ornek.com] — Telefon: [+90 ... ]"
+      ],
+      "items": []
+    }
+  ]
+}

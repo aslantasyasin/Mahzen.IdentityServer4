@@ -80,6 +80,9 @@
     <Folder Include="Repositories\Hybrid\" />
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="Legal\*.json" LogicalName="Legal.%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
     <Content Include="..\..\.dockerignore">
       <Link>.dockerignore</Link>
     </Content>
